@@ -19,7 +19,7 @@ import { fileURLToPath } from "url";
 
 
 const CONFIG_DIR =
-    process.env.ZOHO_MCP_CONFIG_DIR || path.join(os.homedir(), ".zoho-mail-mcp");
+    process.env.ZOHO_MCP_CONFIG_DIR || path.join(os.homedir(), ".yt-zoho-mcp");
 const CREDENTIALS_PATH = path.join(CONFIG_DIR, "credentials.json");
 
 const ZOHO_API_BASE = "https://mail.zoho.com";

@@ -37,7 +37,7 @@ Implements the [Model Context Protocol](https://modelcontextprotocol.io) specifi
 
 ### 2. Place the credentials
 
-Create `~/.zoho-mail-mcp/credentials.json`:
+Create `~/.yt-zoho-mcp/credentials.json` (the config dir is named after the npm package, `yt-zoho-mcp`):
 
 ```json
 {
@@ -55,7 +55,7 @@ The server refreshes the access token automatically from `refreshToken` on every
 
 | Env var | Default | Description |
 |---------|---------|-------------|
-| `ZOHO_MCP_CONFIG_DIR` | `~/.zoho-mail-mcp` | Directory holding `credentials.json` |
+| `ZOHO_MCP_CONFIG_DIR` | `~/.yt-zoho-mcp` | Directory holding `credentials.json` |
 
 ## MCP host config
 
