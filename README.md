@@ -26,11 +26,11 @@ Implements the [Model Context Protocol](https://modelcontextprotocol.io) specifi
 4. Generate an OAuth token with the **offline** scope to get a `refresh_token`:
 
    ```
-   ZohoMail.accounts.READ
-   ZohoMail.messages.READ
-   ZohoMail.messages.CREATE
-   ZohoMail.messages.UPDATE
-   ZohoMail.messages.DELETE
+   virtualoffice.accounts.read
+   virtualoffice.messages.read
+   virtualoffice.messages.create
+   virtualoffice.messages.update
+   virtualoffice.messages.delete
    ```
 
 5. Find your `account_id` via the [Get Accounts](https://www.zoho.com/mail/help/api/v1/get-accounts.html) endpoint, and note your email address (e.g. `you@example.com`).
