@@ -37,7 +37,7 @@ Implements the [Model Context Protocol](https://modelcontextprotocol.io) specifi
 
 ### 2. Place the credentials
 
-Create `~/.yt-zoho-mcp/credentials.json` (the config dir is named after the npm package, `yt-zoho-mcp`):
+Installing the package creates the config directory `~/.yt-zoho-mcp` (named after the npm package, `yt-zoho-mcp`) automatically via a `postinstall` script. Drop `credentials.json` into it:
 
 ```json
 {

@@ -8,10 +8,12 @@
     "yt-zoho-mcp": "index.js"
   },
   "scripts": {
+    "postinstall": "node scripts/postinstall.js",
     "test": "node --test --experimental-test-coverage"
   },
   "files": [
-    "index.js"
+    "index.js",
+    "scripts/postinstall.js"
   ],
   "keywords": [
     "mcp",
