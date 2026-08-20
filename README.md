@@ -2,6 +2,8 @@
 
 MCP server for **Zoho Mail** — search, read, send, and manage messages across folders.
 
+[![npm](https://img.shields.io/npm/v/yt-zoho-mcp)](https://www.npmjs.com/package/yt-zoho-mcp)
+
 Implements the [Model Context Protocol](https://modelcontextprotocol.io) specification: it runs over the stdio transport, speaks JSON-RPC 2.0, negotiates the protocol version on `initialize`, advertises `tools` capabilities, and describes each tool with a JSON Schema. Protocol version negotiation is handled by the `@modelcontextprotocol/sdk` `Server` class, which defaults to the latest supported version.
 
 ## Tools
