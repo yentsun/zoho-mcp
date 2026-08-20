@@ -32,7 +32,9 @@ function loadCreds(credentialsPath = CREDENTIALS_PATH) {
             `Credentials file not found at ${credentialsPath}. Create it with keys: clientId, clientSecret, refreshToken, accountId, email (see README.md).`
         );
     }
-    return JSON.parse(fs.readFileSync(credentialsPath, "utf8"));
+    // Strip a UTF-8 BOM (Windows editors/PowerShell add one) so JSON.parse succeeds.
+    const raw = fs.readFileSync(credentialsPath, "utf8").replace(/^\uFEFF/, "");
+    return JSON.parse(raw);
 }
 
 function saveCreds(creds, credentialsPath = CREDENTIALS_PATH) {
